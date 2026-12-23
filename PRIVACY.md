@@ -38,6 +38,11 @@ We don't share your information with anyone else, unless the law requires it.
 
 The website doesn't use cookies, ads or tracking. If you change the language, your browser remembers your choice. The companies that host the site, GitHub and Netlify, may log your internet address.
 
+- **iPhone waiting list:** if you join, we save your email address, your language and the date. We use them only to write to you about an iPhone version. To be removed, enter your email in the same form and tap **Take me off the list**.
+- **Reviews:** if you leave a review, we save your name, stars, review, language and the date. If we publish it, everyone can see it. You don't have to use your full name. To have a review removed, contact us.
+
+Supabase stores both in the United States and may log your internet address.
+
 ## Deleting your information
 
 - **Your account:** in the app, open **Settings**, then tap **Delete my account**. This deletes your account and the progress saved online right away. Technical logs may remain for a short time.
@@ -98,6 +103,11 @@ Nou pa pataje enfòmasyon ou ak okenn lòt moun, sòf si lalwa mande sa.
 ## Sit entènèt la
 
 Sit la pa sèvi ak cookie, piblisite oswa zouti ki swiv ou. Si ou chanje lang lan, navigatè ou sonje chwa ou. Konpayi ki kenbe sit la, GitHub ak Netlify, ka anrejistre adrès entènèt ou.
+
+- **Lis iPhone:** si ou enskri sou lis la, nou anrejistre imèl ou, lang ou ak dat la. Nou sèvi ak yo sèlman pou ekri ou sou yon vèsyon iPhone. Pou ou soti sou li, mete imèl ou nan menm fòm nan epi peze **Retire m sou lis la**.
+- **Revi:** si ou kite yon revi, nou anrejistre non ou, zetwal yo, revi a, lang ou ak dat la. Si nou pibliye l, tout moun ka wè l. Ou pa oblije mete tout non ou. Pou nou retire yon revi, kontakte nou.
+
+Supabase kenbe yo Ozetazini epi li ka anrejistre adrès entènèt ou.
 
 ## Efase enfòmasyon ou
 

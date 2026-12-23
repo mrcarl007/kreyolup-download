@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ht" data-lang="k">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KreyolUp: Revi / Reviews</title>
+<meta name="description" content="Li sa moun yo di sou KreyolUp, epi kite pwòp revi pa ou. Read what people say about KreyolUp and leave your own review.">
+<link rel="icon" href="img/icon.png">
+<meta name="theme-color" content="#00209f">
+<meta property="og:title" content="KreyolUp: Sa moun yo di">
+<meta property="og:description" content="Li revi yo epi kite pa ou a.">
+<meta property="og:image" content="https://kreyolup.netlify.app/og-image.jpg">
+<link rel="stylesheet" href="style.css">
+<script>try{if(localStorage.lang==='e')document.documentElement.dataset.lang='e',document.documentElement.lang='en'}catch{}</script>
+</head>
+<body>
+<header class="bar">
+  <nav>
+    <a class="logo" href="./"><img src="img/icon.png" alt="" width="44" height="44">KreyolUp</a>
+    <div class="langs" role="group" aria-label="Lang / Language">
+      <button type="button" data-set="k" lang="ht">Kreyòl</button><button type="button" data-set="e" lang="en">English</button>
+    </div>
+  </nav>
+</header>
+<main>
+<section class="two">
+  <div>
+    <h1><span class="k">Di nou sa ou panse</span><span class="e">Tell us what you think</span></h1>
+    <p><span class="k">Ou eseye KreyolUp? Di sa ou renmen ak sa nou ta dwe amelyore.</span><span class="e">Have you tried KreyolUp? Say what you like and what we should improve.</span></p>
+    <p><span class="k">Nou li chak revi anvan li parèt. Nou pibliye ni bon ni move revi. Nou kenbe sèlman spam, joure ak enfòmasyon pèsonèl.</span><span class="e">We read each review before it appears. We publish good and bad ones, and only hold back spam, insults and personal information.</span></p>
+  </div>
+  <form id="review-form">
+    <label for="name"><span class="k">Non ou (tout moun ap wè l)</span><span class="e">Your name (everyone will see it)</span></label>
+    <input id="name" name="name" required maxlength="40" autocomplete="given-name">
+    <fieldset><legend><span class="k">Konbyen zetwal?</span><span class="e">How many stars?</span></legend>
+      <div class="pick"><input type="radio" name="rating" id="s5" value="5" required><label for="s5" aria-label="5 / 5">★</label><input type="radio" name="rating" id="s4" value="4" required><label for="s4" aria-label="4 / 5">★</label><input type="radio" name="rating" id="s3" value="3" required><label for="s3" aria-label="3 / 5">★</label><input type="radio" name="rating" id="s2" value="2" required><label for="s2" aria-label="2 / 5">★</label><input type="radio" name="rating" id="s1" value="1" required><label for="s1" aria-label="1 / 5">★</label></div>
+    </fieldset>
+    <label for="body"><span class="k">Revi ou</span><span class="e">Your review</span></label>
+    <textarea id="body" name="body" required minlength="3" maxlength="600" rows="5"></textarea>
+    <input class="trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="btn red"><span class="k">Voye revi a</span><span class="e">Send review</span></button>
+    <p class="said" role="status"></p>
+  </form>
+</section>
+<section class="voices">
+  <h2><span class="k">Sa moun yo di</span><span class="e">What people say</span></h2>
+  <div id="reviews" class="reviews" data-limit="100"></div>
+  <p id="no-reviews"><span class="k">Poko gen revi. Se ou ki ka premye a!</span><span class="e">No reviews yet. You could be the first!</span></p>
+</section>
+</main>
+
+<footer>
+  <span>KreyolUp</span>
+  <a href="reviews.html"><span class="k">Revi</span><span class="e">Reviews</span></a>
+  <a href="PRIVACY.html"><span class="k">Règ konfidansyalite</span><span class="e">Privacy policy</span></a>
+  <a href="https://github.com/mrcarl007/kreyolup-download/issues"><span class="k">Kesyon oswa pwoblèm</span><span class="e">Questions or problems</span></a>
+</footer>
+<script src="page.js"></script>
+<script src="forms.js"></script>
+</body>
+</html>

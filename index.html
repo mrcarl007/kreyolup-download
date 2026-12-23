@@ -35,7 +35,7 @@
         <a class="btn" data-apk href="https://github.com/mrcarl007/kreyolup-download/releases/latest/download/kreyolup.apk"><span class="k">Telechaje pou Android</span><span class="e">Download for Android</span></a>
         <p class="small"><span class="k">Gratis, san piblisite. 2 MB. Android 8 oswa pi resan.</span><span class="e">Free, with no ads. 2 MB. Android 8 or newer.</span></p>
       </div>
-      <p class="iphone" hidden><b><span class="k">KreyolUp poko disponib sou iPhone.</span><span class="e">KreyolUp isn't on iPhone yet.</span></b> <span class="k">Si ou konnen yon moun ki gen Android, voye paj sa a ba li.</span><span class="e">If you know someone with an Android phone, send them this page.</span></p>
+      <p class="iphone" hidden><b><span class="k">KreyolUp poko disponib sou iPhone.</span><span class="e">KreyolUp isn't on iPhone yet.</span></b> <span class="k">Si ou konnen yon moun ki gen Android, voye paj sa a ba li.</span><span class="e">If you know someone with an Android phone, send them this page.</span><a class="btn" href="#iphone"><span class="k">Mete m sou lis iPhone lan</span><span class="e">Join the iPhone list</span></a></p>
       <div class="qr"><img src="img/qr.svg" alt="QR code" width="112" height="112"><p><span class="k">Ou sou yon òdinatè? Eskane kòd sa a ak telefòn Android ou.</span><span class="e">On a computer? Scan this code with your Android phone.</span></p></div>
     </div>
     <div class="phones">
@@ -75,6 +75,28 @@
   </ol>
 </section>
 
+<section class="two" id="iphone">
+  <div>
+    <h2><span class="k">Ou gen yon iPhone?</span><span class="e">Have an iPhone?</span></h2>
+    <p><span class="k">Vèsyon iPhone lan poko egziste. Si ase moun enterese, m ap travay sou li. Kite imèl ou, epi n ap ekri ou si li pare.</span><span class="e">There's no iPhone version yet. If enough people are interested, I'll work on one. Leave your email and we'll write to you if it's ready.</span></p>
+  </div>
+  <form id="iphone-form">
+    <label for="email"><span class="k">Imèl ou</span><span class="e">Your email</span></label>
+    <input id="email" name="email" type="email" required maxlength="254" autocomplete="email">
+    <input class="trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="btn red" value="join"><span class="k">Mete m sou lis la</span><span class="e">Add me to the list</span></button>
+    <p class="said" role="status"></p>
+    <p class="small"><span class="k">N ap sèvi ak imèl ou pou sa sèlman.</span><span class="e">We'll only use your email for this.</span> <button class="plain" value="leave"><span class="k">Retire m sou lis la</span><span class="e">Take me off the list</span></button></p>
+  </form>
+</section>
+
+<section class="voices">
+  <h2><span class="k">Sa moun yo di</span><span class="e">What people say</span></h2>
+  <div id="reviews" class="reviews" data-limit="3"></div>
+  <p id="no-reviews"><span class="k">Ou eseye KreyolUp? Se ou ki ka premye moun ki bay yon revi.</span><span class="e">Have you tried KreyolUp? You could be the first to review it.</span></p>
+  <a class="btn blue" href="reviews.html"><span class="k">Li revi yo oswa ekri youn</span><span class="e">Read or write a review</span></a>
+</section>
+
 <section class="kafe">
   <svg viewBox="0 0 220 200" role="img" aria-label="Yon tas kafe / A cup of coffee"><ellipse cx="102" cy="180" rx="92" ry="13" fill="#a80c29"/><ellipse cx="102" cy="172" rx="80" ry="11" fill="#fff"/><path d="M158 88c42-8 44 52-8 50" fill="none" stroke="#dfe5ff" stroke-width="14"/><path d="M36 74h132c0 62-18 96-66 96S36 136 36 74z" fill="#fff"/><path d="M128 74h40c0 62-18 96-66 96 26-14 32-52 26-96z" fill="#dfe5ff"/><ellipse cx="102" cy="74" rx="66" ry="14" fill="#fff"/><ellipse cx="102" cy="76" rx="57" ry="10" fill="#4a2413"/><path d="M80 52c-14-16 12-22 0-42M112 52c-14-16 12-22 0-42" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".75"/></svg>
   <div>
@@ -99,9 +121,11 @@
 
 <footer>
   <span>KreyolUp</span>
+  <a href="reviews.html"><span class="k">Revi</span><span class="e">Reviews</span></a>
   <a href="PRIVACY.html"><span class="k">Règ konfidansyalite</span><span class="e">Privacy policy</span></a>
   <a href="https://github.com/mrcarl007/kreyolup-download/issues"><span class="k">Kesyon oswa pwoblèm</span><span class="e">Questions or problems</span></a>
 </footer>
 <script src="page.js"></script>
+<script src="forms.js"></script>
 </body>
 </html>
