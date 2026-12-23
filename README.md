@@ -21,3 +21,7 @@ Ou bezwen yon telefòn Android 8 oswa pi resan. Li pa mache sou iPhone.
 3. If your phone asks for permission to install apps, allow it, then tap **Install**.
 
 You need Android 8 or newer. It doesn't work on iPhone.
+
+---
+
+[Règ konfidansyalite / Privacy policy](PRIVACY.md)
