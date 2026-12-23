@@ -1,0 +1,27 @@
+# Publishes kreyolup.apk when version.txt changes.
+name: Publish
+on:
+  push:
+    branches: [main]
+    paths: [version.txt]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      # The public fingerprint of KreyolUp's signing key. Phones refuse updates signed with another.
+      FINGERPRINT: 2da9c869dd4b8891bc7af6bc794dc2152b6f3ae7faa55957cd92792b7353d6cd
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the app
+        run: |
+          tools=$(ls -d "$ANDROID_HOME"/build-tools/*/ | sort -V | tail -1)
+          "$tools/apksigner" verify --print-certs kreyolup.apk | grep "$FINGERPRINT"
+          "$tools/aapt2" dump badging kreyolup.apk | grep "^package: name='com.kreyolup.app'.* versionName='$(cat version.txt)'"
+      - name: Publish
+        run: |
+          version=$(cat version.txt)
+          gh release create "v$version" kreyolup.apk version.txt --target "$GITHUB_SHA" --title "KreyolUp $version" --notes "KreyolUp $version"
