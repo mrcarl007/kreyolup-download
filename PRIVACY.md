@@ -2,7 +2,7 @@
 
 *Last updated: December 23, 2026* · [Li l an Kreyòl](#règ-konfidansyalite-kreyolup)
 
-This policy covers the KreyolUp app for Android. KreyolUp is made by an independent developer, [mrcarl007 on GitHub](https://github.com/mrcarl007).
+This policy covers the KreyolUp app for Android and the KreyolUp website. KreyolUp is made by an independent developer, [mrcarl007 on GitHub](https://github.com/mrcarl007).
 
 **In short:** you can use KreyolUp without an account. There are no ads and no tracking, and we don't sell your information.
 
@@ -34,6 +34,10 @@ When you practice speaking, your phone's own speech service, often Google's, tur
 
 We don't share your information with anyone else, unless the law requires it.
 
+## This website
+
+The website doesn't use cookies, ads or tracking. If you change the language, your browser remembers your choice. The companies that host the site, GitHub and Netlify, may log your internet address.
+
 ## Deleting your information
 
 - **Your account:** in the app, open **Settings**, then tap **Delete my account**. This deletes your account and the progress saved online right away. Technical logs may remain for a short time.
@@ -59,7 +63,7 @@ For questions, [open an issue on GitHub](https://github.com/mrcarl007/kreyolup-d
 
 *Dènye chanjman: 23 desanm 2026*
 
-Règ sa yo se pou aplikasyon KreyolUp pou Android. Se yon devlopè endepandan ki fè KreyolUp: [mrcarl007 sou GitHub](https://github.com/mrcarl007).
+Règ sa yo se pou aplikasyon KreyolUp pou Android ak sit KreyolUp la. Se yon devlopè endepandan ki fè KreyolUp: [mrcarl007 sou GitHub](https://github.com/mrcarl007).
 
 **An rezime:** ou ka sèvi ak KreyolUp san kont. Pa gen piblisite, nou pa swiv ou, epi nou pa vann enfòmasyon ou.
 
@@ -90,6 +94,10 @@ Lè ou pratike pale, sèvis vwa telefòn ou, souvan se pa Google, chanje vwa ou 
 - **Sipò:** si ou chwazi sipòte KreyolUp, ou soti nan aplikasyon an epi ou peye ak Cash App oswa PayPal. Se règ pa yo ki aplike. Nou pa wè enfòmasyon kat ou oswa bank ou, men nou ka wè sa yo montre nou, tankou non ou.
 
 Nou pa pataje enfòmasyon ou ak okenn lòt moun, sòf si lalwa mande sa.
+
+## Sit entènèt la
+
+Sit la pa sèvi ak cookie, piblisite oswa zouti ki swiv ou. Si ou chanje lang lan, navigatè ou sonje chwa ou. Konpayi ki kenbe sit la, GitHub ak Netlify, ka anrejistre adrès entènèt ou.
 
 ## Efase enfòmasyon ou
 
